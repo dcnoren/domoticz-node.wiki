@@ -24,6 +24,8 @@ On the server you want to run domoticz-node on:
 
 Edit the default config values using the information from your MQTT broker and the Wit.ai client API key for your application. config.security.username and config.security.password are the username/password for basic-auth to protect your dashboard.  
 
+	vim idxMap.js
+
 Edit the idxMap.js file to enter/change any information around the devices that appear on the dashboard. You can find these values by viewing the devices in Domoticz. This is specifically setup to create a de-cluttered dashboard with only the devices you care about. idxMap.scenes.definitions is used to setup scene mappings to Domoticz scenes. You must have scenes defined already in Domoticz. You can find the idx for them in the devices menu, looking for a "scene" device. Define them as:  
 
 
@@ -33,11 +35,6 @@ For example:
 
 
 	idxMap.scenes.definitions[1] = "All Off";
-
-To make these changes:  
-
-
-	vim idxMap.js
 
 Install and run:  
 
