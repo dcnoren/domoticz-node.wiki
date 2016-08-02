@@ -42,7 +42,7 @@ To run on a different port:
 Suggest you use pm2 or other node manager to keep everything running
 
 # To-Do
-Lots! But, right now, the most urgent thing is making the Wit.ai mappings more easily defined, and maybe finding the names of devices based on pattern-matching, versus requiring manual definitions. These are defined in app.js, I will move them to idxMap.js soon.
+Lots! But, right now, the most urgent thing is making the Wit.ai mappings more easily defined, and maybe finding the names of devices based on pattern-matching, versus requiring manual definitions.
 
 # Help!
 Please feel free to fork or contact me or file issues/suggestions!
